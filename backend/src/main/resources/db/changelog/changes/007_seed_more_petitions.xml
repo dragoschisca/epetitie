@@ -7,7 +7,7 @@
 
     <changeSet id="007-1" author="dragos">
         <insert tableName="petitions">
-            <column name="id" valueNumeric="104"/>
+            <column name="id" valueNumeric="1004"/>
             <column name="tracking_number" value="PET-2026-10004"/>
             <column name="author_id" valueNumeric="4"/>
             <column name="is_public_initiative" valueBoolean="true"/>
@@ -23,7 +23,7 @@
         </insert>
 
         <insert tableName="petitions">
-            <column name="id" valueNumeric="105"/>
+            <column name="id" valueNumeric="1005"/>
             <column name="tracking_number" value="PET-2026-10005"/>
             <column name="author_id" valueNumeric="4"/>
             <column name="is_public_initiative" valueBoolean="false"/>
@@ -41,7 +41,7 @@
         </insert>
 
         <insert tableName="petitions">
-            <column name="id" valueNumeric="106"/>
+            <column name="id" valueNumeric="1006"/>
             <column name="tracking_number" value="PET-2026-10006"/>
             <column name="author_id" valueNumeric="4"/>
             <column name="is_public_initiative" valueBoolean="true"/>
@@ -57,7 +57,7 @@
         </insert>
 
         <insert tableName="petitions">
-            <column name="id" valueNumeric="107"/>
+            <column name="id" valueNumeric="1007"/>
             <column name="tracking_number" value="PET-2026-10007"/>
             <column name="author_id" valueNumeric="4"/>
             <column name="is_public_initiative" valueBoolean="true"/>
@@ -76,7 +76,7 @@
         </insert>
 
         <insert tableName="petitions">
-            <column name="id" valueNumeric="108"/>
+            <column name="id" valueNumeric="1008"/>
             <column name="tracking_number" value="PET-2026-10008"/>
             <column name="author_id" valueNumeric="4"/>
             <column name="is_public_initiative" valueBoolean="false"/>
@@ -95,8 +95,8 @@
         </insert>
 
         <insert tableName="petition_history">
-            <column name="id" valueNumeric="104"/>
-            <column name="petition_id" valueNumeric="104"/>
+            <column name="id" valueNumeric="1004"/>
+            <column name="petition_id" valueNumeric="1004"/>
             <column name="to_status" value="COLLECTING_SIGNATURES"/>
             <column name="note" value="Inițiativă publică creată și deschisă pentru colectare de semnături."/>
             <column name="actor_id" valueNumeric="4"/>
@@ -104,8 +104,8 @@
         </insert>
 
         <insert tableName="petition_history">
-            <column name="id" valueNumeric="105"/>
-            <column name="petition_id" valueNumeric="105"/>
+            <column name="id" valueNumeric="1005"/>
+            <column name="petition_id" valueNumeric="1005"/>
             <column name="to_status" value="SUBMITTED"/>
             <column name="note" value="Petiție depusă spre analiză."/>
             <column name="actor_id" valueNumeric="4"/>
@@ -113,8 +113,8 @@
         </insert>
 
         <insert tableName="petition_history">
-            <column name="id" valueNumeric="106"/>
-            <column name="petition_id" valueNumeric="106"/>
+            <column name="id" valueNumeric="1006"/>
+            <column name="petition_id" valueNumeric="1006"/>
             <column name="to_status" value="COLLECTING_SIGNATURES"/>
             <column name="note" value="Inițiativă publică creată și deschisă pentru colectare de semnături."/>
             <column name="actor_id" valueNumeric="4"/>
@@ -122,8 +122,8 @@
         </insert>
 
         <insert tableName="petition_history">
-            <column name="id" valueNumeric="107"/>
-            <column name="petition_id" valueNumeric="107"/>
+            <column name="id" valueNumeric="1007"/>
+            <column name="petition_id" valueNumeric="1007"/>
             <column name="from_status" value="COLLECTING_SIGNATURES"/>
             <column name="to_status" value="SUBMITTED"/>
             <column name="note" value="Pragul de semnături atins. Depusă spre analiză."/>
@@ -132,8 +132,8 @@
         </insert>
 
         <insert tableName="petition_history">
-            <column name="id" valueNumeric="108"/>
-            <column name="petition_id" valueNumeric="108"/>
+            <column name="id" valueNumeric="1008"/>
+            <column name="petition_id" valueNumeric="1008"/>
             <column name="from_status" value="SUBMITTED"/>
             <column name="to_status" value="IN_REVIEW"/>
             <column name="note" value="Dosar preluat în examinare."/>
